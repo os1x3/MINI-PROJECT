@@ -1,0 +1,42 @@
+disease,symptoms
+Common Cold,runny nose; sneezing; sore throat; mild cough; nasal congestion
+Influenza,fever; chills; muscle aches; headache; cough; sore throat
+Migraine,headache; nausea; sensitivity to light; visual aura
+Gastroenteritis,diarrhea; vomiting; abdominal pain; fever
+Allergic Rhinitis,sneezing; itchy eyes; runny nose; nasal congestion
+Bronchitis,cough; sputum production; chest discomfort; mild fever
+Pneumonia,fever; cough; chest pain; shortness of breath
+Urinary Tract Infection,frequent urination; burning urination; lower abdominal pain; cloudy urine
+Hypertension,headache; blurred vision; dizziness; nosebleeds
+Diabetes,frequent urination; increased thirst; unexplained weight loss; fatigue
+Anemia,fatigue; pallor; shortness of breath; dizziness
+Chickenpox,fever; itchy rash; blisters; fatigue
+Mononucleosis,fatigue; sore throat; swollen lymph nodes; fever
+Appendicitis,abdominal pain; nausea; vomiting; loss of appetite; fever
+Shingles,painful rash; blisters; burning sensation; sensitivity
+Otitis Media,ear pain; fever; hearing difficulty; ear drainage
+Sinusitis,facial pain; nasal congestion; loss of smell; postnasal drip
+Dermatitis,itchy rash; redness; swelling; blisters
+Hepatitis,jaundice; abdominal pain; dark urine; fatigue
+Tuberculosis,chronic cough; weight loss; night sweats; fever
+COVID-19,fever; cough; loss of taste; loss of smell; shortness of breath
+Depression,persistent sadness; loss of interest; sleep changes; appetite changes
+Anxiety,palpitations; restlessness; sweating; difficulty concentrating
+Hypothyroidism,fatigue; weight gain; cold intolerance; constipation
+Hyperthyroidism,weight loss; heat intolerance; palpitations; tremors
+Kidney Stones,severe flank pain; blood in urine; nausea; vomiting
+Migraine with Aura,visual disturbances; headache; nausea; sensitivity to light
+Allergic Conjunctivitis,red eyes; itching; tearing; burning sensation
+Food Poisoning,vomiting; diarrhea; abdominal cramps; fever
+Common Cold,runny nose; sneezing; sore throat; cough; mild fever
+Influenza,high fever; cough; sore throat; muscle aches; fatigue; headache
+COVID-19,fever; dry cough; fatigue; loss of taste; shortness of breath
+Allergic Rhinitis,sneezing; itchy eyes; runny nose; nasal congestion
+Malaria,fever; chills; sweating; headache; nausea
+Dengue,high fever; severe headache; joint pain; rash; nausea
+Migraine,throbbing headache; nausea; sensitivity to light; visual aura
+Gastroenteritis,diarrhea; vomiting; abdominal pain; fever
+Urinary Tract Infection,frequent urination; burning urination; pelvic pain; cloudy urine
+Chickenpox,fever; itchy rash; blisters; fatigue
+Pneumonia,fever; productive cough; shortness of breath; chest pain
+Bronchitis,cough; mucus; chest discomfort; mild fever

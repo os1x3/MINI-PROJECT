@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Login - AI Health Guard</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+</head>
+
+<body>
+    <div class="background-orb"></div>
+    <div class="container">
+        <header>
+            <h1>Login</h1>
+            <p>Access your health history.</p>
+        </header>
+
+        <main>
+            <div class="glass-card">
+                <input type="text" id="username" class="auth-input" placeholder="Username" required>
+                <input type="password" id="password" class="auth-input" placeholder="Password" required>
+                <button id="loginBtn">Login</button>
+                <div id="errorMsg" class="error hidden"></div>
+
+                <p class="auth-link">Don't have an account? <a href="register.html">Register here</a></p>
+                <p class="auth-link"><a href="index.html">Back to Home</a></p>
+            </div>
+        </main>
+    </div>
+    <script src="app.js"></script> <!-- Utilizing app.js for shared logic if valid, or we create separate auth.js -->
+    <script>
+        // Simple inline script
+        const loginPageBtn = document.getElementById('loginBtn');
+        const loginErrorMsg = document.getElementById('errorMsg');
+
+        loginPageBtn.addEventListener('click', async () => {
+            const username = document.getElementById('username').value;
+            const password = document.getElementById('password').value;
+
+            // Dynamic URL (matching app.js)
+            const BASE_AUTH_API = window.location.hostname === '127.0.0.1'
+                ? "http://127.0.0.1:5000"
+                : "http://localhost:5000";
+
+            try {
+                const res = await fetch(`${BASE_AUTH_API}/login`, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ username, password }),
+                    credentials: 'include' // CRITICAL for cookies
+                });
+                const data = await res.json();
+                if (res.ok) {
+                    window.location.href = 'index.html';
+                } else {
+                    loginErrorMsg.innerText = data.error;
+                    loginErrorMsg.classList.remove('hidden');
+                }
+            } catch (err) {
+                loginErrorMsg.innerText = "Connection failed";
+                loginErrorMsg.classList.remove('hidden');
+            }
+        });
+    </script>
+</body>
+
+</html>

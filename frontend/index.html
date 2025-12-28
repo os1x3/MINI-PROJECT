@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Symptom Checker</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+</head>
+
+<body>
+    <div class="background-orb"></div>
+    <div class="container">
+        <header>
+            <h1>AI Health Guard</h1>
+            <p>Describe your symptoms and let our AI analyze potential conditions.</p>
+        </header>
+
+        <main>
+            <div class="input-section glass-card">
+                <textarea id="symptomsInput" placeholder="E.g., I have a fever, bad cough, and headache..."></textarea>
+                <button id="predictBtn">Analyze Symptoms</button>
+                <div id="errorMsg" class="error hidden"></div>
+            </div>
+
+            <div id="resultsSection" class="results-section hidden">
+                <h2>Analysis Results</h2>
+                <div id="predictionsList" class="predictions-grid">
+                    <!-- Predictions will be injected here -->
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>Disclaimer: This is an AI prototype. Always consult a doctor for medical advice.</p>
+        </footer>
+    </div>
+    <!-- History Sidebar -->
+    <div id="historySidebar" class="sidebar">
+        <div class="sidebar-header">
+            <h2>History</h2>
+            <button id="closeSidebar" class="close-btn">&times;</button>
+        </div>
+        <div id="sidebarHistoryList" class="predictions-grid">
+            <!-- Sidebar history items injected here -->
+        </div>
+    </div>
+
+    <!-- History Sidebar -->
+    <div id="historySidebar" class="sidebar">
+        <div class="sidebar-header">
+            <h2>History</h2>
+            <button id="closeSidebar" class="close-btn">&times;</button>
+        </div>
+        <div id="sidebarHistoryList" class="predictions-grid">
+            <!-- Sidebar history items injected here -->
+        </div>
+    </div>
+
+    <!-- Guest Welcome Modal -->
+    <div id="guestModal" class="modal-overlay">
+        <div class="modal-content">
+            <h2 class="modal-title">Welcome to Health Guard! 🏥</h2>
+            <p class="modal-text">Create an account to save your prediction history and track your health over time.</p>
+            <div class="modal-actions">
+                <a href="login.html" class="btn-primary-modal">Login / Register</a>
+                <button id="skipModalBtn" class="btn-secondary-modal">Skip for now</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
